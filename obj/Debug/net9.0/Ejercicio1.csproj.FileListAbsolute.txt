@@ -1,0 +1,21 @@
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\bin\Debug\net9.0\Ejercicio1.exe
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\bin\Debug\net9.0\Ejercicio1.deps.json
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\bin\Debug\net9.0\Ejercicio1.runtimeconfig.json
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\bin\Debug\net9.0\Ejercicio1.dll
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\bin\Debug\net9.0\Ejercicio1.pdb
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\Ejercicio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\Ejercicio1.AssemblyInfoInputs.cache
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\Ejercicio1.AssemblyInfo.cs
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\Ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\Ejercicio1.dll
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\refint\Ejercicio1.dll
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\Ejercicio1.pdb
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\Ejercicio1.genruntimeconfig.cache
+C:\Users\manue\OneDrive\Desktop\C# - II Semestre\Ejercicio1\obj\Debug\net9.0\ref\Ejercicio1.dll
+C:\Users\manue\OneDrive\Desktop\C# Ejercicios\Ejercicio1\obj\Debug\net9.0\Ejercicio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manue\OneDrive\Desktop\C# Ejercicios\Ejercicio1\obj\Debug\net9.0\Ejercicio1.AssemblyInfoInputs.cache
+C:\Users\manue\OneDrive\Desktop\C# Ejercicios\Ejercicio1\obj\Debug\net9.0\Ejercicio1.AssemblyInfo.cs
+C:\Users\manue\OneDrive\Desktop\C# Ejercicios\Ejercicio1\obj\Debug\net9.0\Ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\manue\OneDrive\Desktop\C# Ejercicios\Ejercicio1\obj\Debug\net9.0\Ejercicio1.dll
+C:\Users\manue\OneDrive\Desktop\C# Ejercicios\Ejercicio1\obj\Debug\net9.0\refint\Ejercicio1.dll
+C:\Users\manue\OneDrive\Desktop\C# Ejercicios\Ejercicio1\obj\Debug\net9.0\Ejercicio1.pdb
